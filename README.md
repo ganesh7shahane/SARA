@@ -1,33 +1,153 @@
-# React + TypeScript + Vite
+# SARA — SAR Analysis & Reporting Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SARA is a browser-based cheminformatics workbench for medicinal chemists and computational scientists. It lets you load a compound dataset (CSV or SDF), explore structure–activity relationships (SAR), and generate insights — all without writing a single line of code.
 
-Currently, two official plugins are available:
+A lightweight Python/Flask backend handles the cheminformatics-heavy operations (RDKit, ADMET prediction) while the React frontend runs interactively in the browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### 🪄 Dataframe Wizard
+- Upload CSV or SDF files and preview the dataset
+- Clean data: remove invalid SMILES, strip salts, remove duplicates
+- Filter molecules by numeric property ranges
+- Substructure search with 2D structure highlighting
+- Descriptive statistics and distribution histograms
+- Calculate RDKit molecular descriptors and ADMET properties (absorption, metabolism, toxicity)
+- Export the cleaned, enriched dataset as CSV
 
-## Expanding the ESLint configuration
+### 🔬 Scaffold Hunter
+- Extract Murcko or generic Murcko scaffolds from any SMILES dataset (via RDKit backend)
+- Frequency distribution plot of top scaffolds
+- Scaffold gallery with 2D structure rendering
+- Correlate scaffolds with biological activity (boxplot per scaffold)
+- Interactive scaffold–molecule network map with drag-and-drop layout
+- Export scaffold frequency table as CSV
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🧩 R-group Decomposition
+- Cluster molecules by fingerprint similarity (Morgan, RDKit, MACCS) using Tanimoto distance
+- Define a custom scaffold SMILES and decompose a cluster into R-groups via RDKit
+- Visualise clusters and R-group tables with colour-coded substituents
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🔗 MMP Analysis (Matched Molecular Pairs)
+- Identify matched molecular pairs (MMPs) and the chemical transformations between them
+- Quantify the effect of each structural change on biological activity (Δ activity)
+- Sort transforms by frequency or mean Δ activity
+- Browse individual pairs with 2D structure rendering
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
+---
+
+## Architecture
+
+```
+SARA/
+├── backend/
+│   └── admet_server.py   # Python/Flask API (port 5050)
+├── src/
+│   ├── App.tsx            # Main layout, sidebar navigation
+│   └── components/
+│       ├── DataframeWiz.tsx
+│       ├── ScaffoldHunter.tsx
+│       ├── RGroupDecomposition.tsx
+│       ├── MMPAnalysis.tsx
+│       └── MoleculeRenderer.tsx  # RDKit-JS 2D renderer
+└── package.json
+```
+
+The frontend is React 19 + TypeScript, bundled by Vite.  
+The backend is Flask with RDKit (Python), running alongside Vite via `concurrently`.
+
+---
+
+## Requirements
+
+### Node.js
+- Node.js ≥ 18
+- npm ≥ 9
+
+### Python
+- Python 3.10 – 3.14
+- A virtual environment is strongly recommended
+
+### Python packages
+```
+flask
+flask-cors
+pandas
+rdkit
+numpy
+```
+
+Optional (needed for ADMET predictions in Dataframe Wizard):
+```
+admetica
+```
+
+---
+
+## Installation
+
+### 1. Clone the repository
+```bash
+git clone <repository-url>
+cd SARA
+```
+
+### 2. Install Node dependencies
+```bash
+npm install
+```
+
+### 3. Create and activate a Python virtual environment
+```bash
+python3 -m venv .venv
+source .venv/bin/activate      # macOS / Linux
+# .venv\Scripts\activate       # Windows
+```
+
+### 4. Install Python dependencies
+```bash
+pip install flask flask-cors pandas rdkit numpy
+# Optional — for ADMET predictions:
+pip install admetica
+```
+
+---
+
+## Running the app
+
+```bash
+npm run dev
+```
+
+This single command starts both servers concurrently:
+
+| Process | Address |
+|---------|---------|
+| React frontend (Vite) | http://localhost:5173 |
+| Python backend (Flask) | http://localhost:5050 |
+
+Open **http://localhost:5173** in your browser.
+
+> **Note:** The virtual environment must be at `.venv/` inside the project root, as the `dev` script calls `.venv/bin/python` directly. If you placed it elsewhere, update the `dev` script in `package.json`.
+
+---
+
+## Building for production
+
+```bash
+npm run build
+```
+
+The optimised static assets are written to `dist/`. The Flask backend still needs to be running separately for any server-side cheminformatics features to work.
+
+---
+
+## Sample datasets
+
+Each tool has a **Load Sample Data** button that fetches a public dataset automatically, so you can explore the app without preparing your own files first.
+
       tseslint.configs.stylisticTypeChecked,
 
       // Other configs...
