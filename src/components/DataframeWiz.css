@@ -1,0 +1,1088 @@
+/* DataframeWiz Styles - Scoped under .dataframe-wiz */
+.dataframe-wiz {
+  max-width: 2500px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  width: 95%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* Force all children to respect parent width */
+.dataframe-wiz * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Introduction Section */
+.dataframe-wiz .intro-section {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+body.dark-mode .dataframe-wiz .intro-section {
+  background-color: #2a2a2a;
+}
+
+.dataframe-wiz .intro-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.5rem 0;
+}
+
+.dataframe-wiz .intro-section li {
+  margin: 0.3rem 0;
+}
+
+.dataframe-wiz .highlight {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Sections */
+.dataframe-wiz .section-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+body.dark-mode .dataframe-wiz .section-card {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+.dataframe-wiz .section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+body.dark-mode .dataframe-wiz .section-title {
+  color: #e0e0e0;
+}
+
+.dataframe-wiz .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dataframe-wiz .preview-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dataframe-wiz .preview-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+body.dark-mode .dataframe-wiz .preview-controls label {
+  color: #aaa;
+}
+
+.dataframe-wiz .preview-controls input[type="range"] {
+  width: 120px;
+}
+
+.dataframe-wiz .data-info {
+  font-size: 0.85rem;
+  color: #888;
+  background: #f0f0f0;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+body.dark-mode .dataframe-wiz .data-info {
+  background: #333;
+  color: #aaa;
+}
+
+.dataframe-wiz .row-number {
+  color: #999;
+  font-size: 0.85rem;
+  width: 40px;
+}
+
+.dataframe-wiz .section {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  overflow-y: visible;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+body.dark-mode .dataframe-wiz .section {
+  background-color: #1a1a1a;
+  border-color: #333;
+}
+
+.dataframe-wiz .section h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.25rem;
+  text-align: center !important;
+  display: block;
+}
+
+body.dark-mode .dataframe-wiz .section h3 {
+  color: #fff;
+}
+
+/* File Input */
+.dataframe-wiz .file-input-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dataframe-wiz .file-input {
+  display: none;
+}
+
+.dataframe-wiz .file-label {
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: #646cff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.dataframe-wiz .file-label:hover {
+  background-color: #535bf2;
+}
+
+.dataframe-wiz .file-input-container .btn {
+  padding: 1rem 3rem;
+  font-size: 1rem;
+}
+
+.dataframe-wiz .file-name {
+  color: #666;
+  font-size: 0.85rem;
+  text-align: center;
+  width: 100%;
+}
+
+body.dark-mode .dataframe-wiz .file-name {
+  color: #aaa;
+}
+
+/* Buttons - use rem units for consistent sizing */
+.dataframe-wiz .btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.dataframe-wiz .btn-primary {
+  background-color: #646cff;
+  color: white;
+  border-color: #535bf2;
+}
+
+.dataframe-wiz .btn-primary:hover {
+  background-color: #535bf2;
+  border-color: #4349d8;
+}
+
+.dataframe-wiz .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  border-color: #5a6268;
+}
+
+.dataframe-wiz .btn-secondary:hover {
+  background-color: #5a6268;
+  border-color: #4e555b;
+}
+
+body.dark-mode .dataframe-wiz .btn-primary {
+  border-color: #7c83ff;
+}
+
+body.dark-mode .dataframe-wiz .btn-primary:hover {
+  border-color: #9ba0ff;
+}
+
+body.dark-mode .dataframe-wiz .btn-secondary {
+  border-color: #8a939b;
+}
+
+body.dark-mode .dataframe-wiz .btn-secondary:hover {
+  border-color: #a0a8b0;
+}
+
+.dataframe-wiz .button-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Expanders */
+.dataframe-wiz .expander {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  overflow-y: visible;
+  max-width: 100%;
+  min-width: 0;
+}
+
+body.dark-mode .dataframe-wiz .expander {
+  border-color: #444;
+}
+
+.dataframe-wiz .expander summary {
+  padding: 0.6rem 0.875rem;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  user-select: none;
+}
+
+body.dark-mode .dataframe-wiz .expander summary {
+  background-color: #333;
+  color: #fff;
+}
+
+.dataframe-wiz .expander summary:hover {
+  background-color: #eee;
+}
+
+body.dark-mode .dataframe-wiz .expander summary:hover {
+  background-color: #444;
+}
+
+.dataframe-wiz .expander[open] summary {
+  border-bottom: 1px solid #ddd;
+}
+
+body.dark-mode .dataframe-wiz .expander[open] summary {
+  border-bottom-color: #444;
+}
+
+.dataframe-wiz .expander > *:not(summary) {
+  padding: 0.875rem;
+}
+
+/* Column Grid */
+.dataframe-wiz .column-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.4rem;
+}
+
+/* Checkbox & Radio Labels */
+.dataframe-wiz .checkbox-label,
+.dataframe-wiz .radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.dataframe-wiz .checkbox-label input,
+.dataframe-wiz .radio-label input {
+  cursor: pointer;
+}
+
+/* Options Grid/Row */
+.dataframe-wiz .options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 0.875rem;
+}
+
+.dataframe-wiz .options-row {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 0.875rem;
+}
+
+.dataframe-wiz .options-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+
+/* Select */
+.dataframe-wiz .select {
+  padding: 0.4rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #333;
+  font-size: 0.875rem;
+  min-width: 140px;
+}
+
+body.dark-mode .dataframe-wiz .select {
+  background-color: #333;
+  border-color: #555;
+  color: #fff;
+}
+
+/* Sort Controls */
+.dataframe-wiz .sort-controls {
+  display: flex;
+  gap: 0.875rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.dataframe-wiz .sort-direction {
+  display: flex;
+  gap: 0.875rem;
+}
+
+/* Filter Row */
+.dataframe-wiz .filter-row {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 0.875rem;
+}
+
+.dataframe-wiz .filter-row .form-group {
+  flex: 1;
+  min-width: 280px;
+  margin-bottom: 0;
+}
+
+/* Substructure Search */
+.dataframe-wiz .substructure-search {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Alignment Options */
+.dataframe-wiz .alignment-options {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  flex-wrap: wrap;
+  padding: 0.6rem 0.875rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  margin-top: 0.875rem;
+}
+
+body.dark-mode .dataframe-wiz .alignment-options {
+  background: #252525;
+  border-color: #333;
+}
+
+.dataframe-wiz .alignment-status {
+  font-size: 0.85rem;
+}
+
+.dataframe-wiz .alignment-status .computing {
+  color: #f59e0b;
+}
+
+.dataframe-wiz .alignment-status .found {
+  color: #22c55e;
+}
+
+.dataframe-wiz .alignment-status .not-found {
+  color: #888;
+}
+
+body.dark-mode .dataframe-wiz .alignment-status .not-found {
+  color: #666;
+}
+
+.dataframe-wiz .text-input {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  min-width: 280px;
+  flex: 1;
+  max-width: 450px;
+}
+
+body.dark-mode .dataframe-wiz .text-input {
+  background-color: #333;
+  border-color: #555;
+  color: #fff;
+}
+
+.dataframe-wiz .text-input::placeholder {
+  color: #999;
+}
+
+body.dark-mode .dataframe-wiz .text-input::placeholder {
+  color: #666;
+}
+
+/* Slider */
+.dataframe-wiz .slider-container {
+  margin-bottom: 0.875rem;
+}
+
+.dataframe-wiz .slider-container label {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-size: 0.875rem;
+}
+
+.dataframe-wiz .slider-container input[type="range"] {
+  flex: 1;
+  max-width: 280px;
+}
+
+/* Table */
+.dataframe-wiz .table-container {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 500px;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 0.875rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  display: block;
+}
+
+body.dark-mode .dataframe-wiz .table-container {
+  border-color: #444;
+}
+
+.dataframe-wiz .data-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  table-layout: auto;
+}
+
+.dataframe-wiz .data-table th,
+.dataframe-wiz .data-table td {
+  padding: 1rem 0.75rem;
+  border: 1px solid #ddd;
+  text-align: left;
+  white-space: nowrap;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.dark-mode .dataframe-wiz .data-table th,
+body.dark-mode .dataframe-wiz .data-table td {
+  border-color: #444;
+}
+
+.dataframe-wiz .data-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+body.dark-mode .dataframe-wiz .data-table th {
+  background-color: #333;
+}
+
+.dataframe-wiz .data-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+body.dark-mode .dataframe-wiz .data-table tbody tr:hover {
+  background-color: #2a2a2a;
+}
+
+/* Index Column */
+.dataframe-wiz .index-col {
+  width: 45px;
+  min-width: 45px;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #666;
+  font-weight: 500;
+}
+
+body.dark-mode .dataframe-wiz .index-col {
+  background-color: #2a2a2a;
+  color: #999;
+}
+
+/* Sortable Column Headers */
+.dataframe-wiz .sortable-col {
+  cursor: pointer;
+  user-select: none;
+}
+
+.dataframe-wiz .sortable-col:hover {
+  background-color: #e8e8e8;
+}
+
+body.dark-mode .dataframe-wiz .sortable-col:hover {
+  background-color: #404040;
+}
+
+.dataframe-wiz .sort-arrows {
+  display: inline-flex;
+  flex-direction: column;
+  margin-left: 4px;
+  font-size: 0.55rem;
+  line-height: 0.55;
+  vertical-align: middle;
+}
+
+.dataframe-wiz .sort-arrow {
+  color: #ccc;
+  transition: color 0.15s ease;
+}
+
+.dataframe-wiz .sort-arrow.active {
+  color: #646cff;
+}
+
+body.dark-mode .dataframe-wiz .sort-arrow {
+  color: #555;
+}
+
+body.dark-mode .dataframe-wiz .sort-arrow.active {
+  color: #7c83ff;
+}
+
+/* Info & Error Messages */
+.dataframe-wiz .info {
+  color: #666;
+  font-size: 0.85rem;
+  margin: 0.4rem 0;
+}
+
+body.dark-mode .dataframe-wiz .info {
+  color: #aaa;
+}
+
+.dataframe-wiz .error {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin: 0.4rem 0;
+}
+
+.dataframe-wiz .loading {
+  color: #646cff;
+  font-size: 0.85rem;
+}
+
+/* Form Group */
+.dataframe-wiz .form-group {
+  margin-bottom: 0.875rem;
+}
+
+.dataframe-wiz .form-group > label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  font-size: 0.875rem;
+}
+
+/* Radio Group */
+.dataframe-wiz .radio-group {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  margin-bottom: 0.875rem;
+  flex-wrap: wrap;
+}
+
+.dataframe-wiz .radio-group > label:first-child {
+  font-weight: 500;
+}
+
+/* Filter Grid */
+.dataframe-wiz .filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.875rem;
+}
+
+/* Parallel Coordinates Container */
+.dataframe-wiz .parallel-coords-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0.875rem 0;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 0.4rem;
+  overflow-x: auto;
+  box-sizing: border-box;
+}
+
+body.dark-mode .dataframe-wiz .parallel-coords-container {
+  background: #2a2a2a;
+  border-color: #444;
+}
+
+.dataframe-wiz .parallel-coords-container .js-plotly-plot {
+  min-width: fit-content;
+}
+
+/* Constrain all Plotly plots */
+.dataframe-wiz .js-plotly-plot {
+  max-width: 100% !important;
+}
+
+.dataframe-wiz .plotly {
+  max-width: 100% !important;
+}
+
+/* Pagination */
+.dataframe-wiz .pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0.875rem 0;
+  flex-wrap: wrap;
+}
+
+.dataframe-wiz .page-btn {
+  min-width: 28px;
+  height: 28px;
+  padding: 0 0.4rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.15s;
+}
+
+.dataframe-wiz .page-btn:hover:not(:disabled) {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+
+.dataframe-wiz .page-btn.active {
+  background: #646cff;
+  border-color: #646cff;
+  color: #fff;
+}
+
+.dataframe-wiz .page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+body.dark-mode .dataframe-wiz .page-btn {
+  background: #333;
+  border-color: #555;
+  color: #fff;
+}
+
+body.dark-mode .dataframe-wiz .page-btn:hover:not(:disabled) {
+  background: #444;
+  border-color: #666;
+}
+
+body.dark-mode .dataframe-wiz .page-btn.active {
+  background: #646cff;
+  border-color: #646cff;
+}
+
+.dataframe-wiz .page-ellipsis {
+  padding: 0 0.2rem;
+  color: #666;
+}
+
+body.dark-mode .dataframe-wiz .page-ellipsis {
+  color: #888;
+}
+
+.dataframe-wiz .page-info {
+  margin-left: 0.6rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+body.dark-mode .dataframe-wiz .page-info {
+  color: #aaa;
+}
+
+/* Molecule Grid */
+.dataframe-wiz .molecule-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.875rem;
+  margin-top: 0.875rem;
+}
+
+@media (max-width: 1200px) {
+  .dataframe-wiz .molecule-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .dataframe-wiz .molecule-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dataframe-wiz .molecule-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dataframe-wiz .molecule-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.6rem;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.dark-mode .dataframe-wiz .molecule-card {
+  background-color: #2a2a2a;
+  border-color: #444;
+}
+
+.dataframe-wiz .molecule-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.4rem;
+}
+
+.dataframe-wiz .molecule-image svg {
+  width: 100%;
+  height: auto;
+}
+
+.dataframe-wiz .molecule-svg {
+  border: 1px solid #eee;
+  width: 100%;
+  max-width: 100%;
+}
+
+body.dark-mode .dataframe-wiz .molecule-svg {
+  background-color: #fff !important;
+  border-color: #444;
+}
+
+.dataframe-wiz .smiles-display {
+  font-family: monospace;
+  font-size: 0.75rem;
+  padding: 0.4rem;
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+  word-break: break-all;
+  width: 100%;
+  text-align: center;
+}
+
+body.dark-mode .dataframe-wiz .smiles-display {
+  background-color: #1a1a1a;
+  border-color: #333;
+}
+
+.dataframe-wiz .molecule-info {
+  font-size: 0.75rem;
+  width: 100%;
+}
+
+.dataframe-wiz .info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+body.dark-mode .dataframe-wiz .info-row {
+  border-bottom-color: #333;
+}
+
+.dataframe-wiz .info-row:last-child {
+  border-bottom: none;
+}
+
+.dataframe-wiz .info-label {
+  color: #666;
+  flex-shrink: 0;
+}
+
+body.dark-mode .dataframe-wiz .info-label {
+  color: #888;
+}
+
+.dataframe-wiz .info-value {
+  font-weight: 500;
+  word-break: break-all;
+}
+
+/* Descriptor Grid */
+.dataframe-wiz .descriptor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 0.875rem;
+}
+
+/* Help Icon */
+.dataframe-wiz .help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin-left: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #666;
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  cursor: help;
+  vertical-align: middle;
+  transition: all 0.2s ease;
+}
+
+.dataframe-wiz .help-icon:hover {
+  background-color: #646cff;
+  border-color: #646cff;
+  color: white;
+}
+
+body.dark-mode .dataframe-wiz .help-icon {
+  color: #aaa;
+  background-color: #333;
+  border-color: #555;
+}
+
+body.dark-mode .dataframe-wiz .help-icon:hover {
+  background-color: #7c83ff;
+  border-color: #7c83ff;
+  color: white;
+}
+
+/* Descriptor Preview */
+.dataframe-wiz .descriptor-preview {
+  margin-top: 1.25rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+body.dark-mode .dataframe-wiz .descriptor-preview {
+  border-top-color: #444;
+}
+
+.dataframe-wiz .descriptor-preview h4 {
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  color: #333;
+  text-align: center;
+}
+
+body.dark-mode .dataframe-wiz .descriptor-preview h4 {
+  color: #fff;
+}
+
+/* Color Picker */
+.dataframe-wiz input[type="color"] {
+  width: 36px;
+  height: 26px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+body.dark-mode .dataframe-wiz input[type="color"] {
+  border-color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dataframe-wiz .options-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .dataframe-wiz .file-input-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .dataframe-wiz .button-row {
+    flex-direction: column;
+  }
+  
+  .dataframe-wiz .btn {
+    width: 100%;
+  }
+}
+
+/* Chemical Space Visualization */
+.dataframe-wiz .chemical-space-plot {
+  position: relative;
+  margin-top: 0.875rem;
+}
+
+.dataframe-wiz .loading-container {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.dataframe-wiz .molecule-hover-tooltip {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 2px solid #646cff;
+  border-radius: 12px;
+  padding: 0.875rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-width: 220px;
+  text-align: center;
+}
+
+body.dark-mode .dataframe-wiz .molecule-hover-tooltip {
+  background: #2a2a2a;
+  border-color: #646cff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.dataframe-wiz .tooltip-header {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #646cff;
+  margin-bottom: 0.4rem;
+}
+
+.dataframe-wiz .tooltip-smiles {
+  font-family: monospace;
+  font-size: 0.7rem;
+  color: #666;
+  margin-top: 0.4rem;
+  word-break: break-all;
+  line-height: 1.3;
+}
+
+body.dark-mode .dataframe-wiz .tooltip-smiles {
+  color: #aaa;
+}
+
+/* Progress Bar Styles */
+.dataframe-wiz .progress-section {
+  padding: 0.875rem;
+  text-align: center;
+}
+
+.dataframe-wiz .progress-status {
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #333;
+}
+
+body.dark-mode .dataframe-wiz .progress-status {
+  color: #ddd;
+}
+
+.dataframe-wiz .progress-bar-container {
+  width: 100%;
+  height: 18px;
+  background: #e0e0e0;
+  border-radius: 9px;
+  overflow: hidden;
+  position: relative;
+}
+
+body.dark-mode .dataframe-wiz .progress-bar-container {
+  background: #444;
+}
+
+.dataframe-wiz .progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #646cff 0%, #8b5cf6 50%, #a855f7 100%);
+  border-radius: 9px;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.dataframe-wiz .progress-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 100%
+  );
+  animation: dataframe-shimmer 1.5s infinite;
+}
+
+@keyframes dataframe-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.dataframe-wiz .progress-percent {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #646cff;
+}

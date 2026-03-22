@@ -1,0 +1,363 @@
+/* App Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar.collapsed {
+  width: 70px;
+  min-width: 70px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.app-logo {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #646cff;
+  letter-spacing: 2px;
+}
+
+.app-subtitle {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.sidebar-toggle {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.sidebar-toggle:hover {
+  background: rgba(100, 108, 255, 0.3);
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.sidebar-nav-item:hover {
+  background: rgba(100, 108, 255, 0.15);
+  color: #fff;
+}
+
+.sidebar-nav-item.active {
+  background: linear-gradient(135deg, #646cff 0%, #5a5fd6 100%);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.3);
+}
+
+.sidebar.collapsed .sidebar-nav-item {
+  justify-content: center;
+  padding: 0.875rem;
+}
+
+.nav-icon {
+  font-size: 1.25rem;
+  min-width: 24px;
+  text-align: center;
+}
+
+.nav-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-footer {
+  padding: 1rem 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-toggle-sidebar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.theme-toggle-sidebar:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.sidebar.collapsed .theme-toggle-sidebar {
+  justify-content: center;
+  padding: 0.875rem;
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  margin-left: 240px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+  background: #fafafa;
+  overflow-x: hidden;
+  max-width: calc(100vw - 240px);
+}
+
+.main-content.sidebar-collapsed {
+  margin-left: 70px;
+  max-width: calc(100vw - 70px);
+}
+
+body.dark-mode .main-content {
+  background: #1a1a1a;
+}
+
+/* Sub Navigation (for SAR Analyser pages) */
+.sub-nav-menu {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  z-index: 100;
+}
+
+body.dark-mode .sub-nav-menu {
+  background: #242424;
+  border-bottom-color: #333;
+}
+
+.sub-nav-item {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  background: #fff;
+  color: #555;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sub-nav-item:hover {
+  border-color: #646cff;
+  color: #646cff;
+}
+
+.sub-nav-item.active {
+  background: #646cff;
+  border-color: #646cff;
+  color: #fff;
+}
+
+body.dark-mode .sub-nav-item {
+  background: #333;
+  border-color: #444;
+  color: #ccc;
+}
+
+body.dark-mode .sub-nav-item:hover {
+  border-color: #646cff;
+  color: #646cff;
+}
+
+body.dark-mode .sub-nav-item.active {
+  background: #646cff;
+  border-color: #646cff;
+  color: #fff;
+}
+
+/* Sub Page Content */
+.sub-page-content {
+  padding: 1.5rem;
+}
+
+.sub-page-content h1 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+body.dark-mode .sub-page-content h1 {
+  color: #fff;
+}
+
+/* Section Content (for non-SAR pages) */
+.section-content {
+  padding: 2rem;
+}
+
+.section-content h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+body.dark-mode .section-content h1 {
+  color: #fff;
+}
+
+/* Page Placeholder */
+.page-placeholder {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px dashed #ddd;
+}
+
+body.dark-mode .page-placeholder {
+  color: #aaa;
+  background: #2a2a2a;
+  border-color: #444;
+}
+
+.page-placeholder h2 {
+  color: #646cff;
+  margin-bottom: 1rem;
+}
+
+/* Remove old styles */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* Legacy styles cleanup - keeping only necessary ones */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+    min-width: 70px;
+  }
+  
+  .sidebar .nav-label,
+  .sidebar .app-title,
+  .sidebar .app-subtitle {
+    display: none;
+  }
+  
+  .sidebar-nav-item,
+  .theme-toggle-sidebar {
+    justify-content: center;
+    padding: 0.875rem;
+  }
+  
+  .main-content {
+    margin-left: 70px;
+  }
+}

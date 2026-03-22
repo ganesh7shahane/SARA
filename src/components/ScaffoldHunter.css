@@ -1,0 +1,1229 @@
+/* ScaffoldHunter Styles - Matching DataframeWiz Theme */
+.scaffold-hunter {
+  max-width: 2500px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  width: 95%;
+}
+
+/* Intro Section - same as DataframeWiz */
+.scaffold-hunter .intro-section {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+body.dark-mode .scaffold-hunter .intro-section {
+  background-color: #2a2a2a;
+}
+
+.scaffold-hunter .intro-section p {
+  font-size: 1rem;
+  color: #555;
+  margin: 0 0 0.5rem 0;
+}
+
+body.dark-mode .scaffold-hunter .intro-section p {
+  color: #aaa;
+}
+
+.scaffold-hunter .intro-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.5rem 0;
+}
+
+.scaffold-hunter .intro-section li {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+}
+
+body.dark-mode .scaffold-hunter .intro-section li {
+  color: #bbb;
+}
+
+.scaffold-hunter .highlight {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Preview Controls */
+.scaffold-hunter .preview-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.scaffold-hunter .preview-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+body.dark-mode .scaffold-hunter .preview-controls label {
+  color: #aaa;
+}
+
+.scaffold-hunter .preview-controls input[type="range"] {
+  width: 120px;
+}
+
+/* Table */
+.scaffold-hunter .table-container {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 600px;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+body.dark-mode .scaffold-hunter .table-container {
+  border-color: #444;
+}
+
+.scaffold-hunter .data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.scaffold-hunter .data-table th,
+.scaffold-hunter .data-table td {
+  padding: 1rem 0.75rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+body.dark-mode .scaffold-hunter .data-table th,
+body.dark-mode .scaffold-hunter .data-table td {
+  border-color: #444;
+}
+
+.scaffold-hunter .data-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+body.dark-mode .scaffold-hunter .data-table th {
+  background-color: #333;
+}
+
+.scaffold-hunter .data-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+body.dark-mode .scaffold-hunter .data-table tbody tr:hover {
+  background-color: #2a2a2a;
+}
+
+/* Index Column */
+.scaffold-hunter .index-col {
+  width: 50px;
+  min-width: 50px;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #666;
+  font-weight: 500;
+}
+
+body.dark-mode .scaffold-hunter .index-col {
+  background-color: #2a2a2a;
+  color: #999;
+}
+
+/* Sections */
+.scaffold-hunter .section-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+body.dark-mode .scaffold-hunter .section-card {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+.scaffold-hunter .section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+body.dark-mode .scaffold-hunter .section-title {
+  color: #e0e0e0;
+}
+
+.scaffold-hunter .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.scaffold-hunter .data-info {
+  font-size: 0.85rem;
+  color: #888;
+  background: #f0f0f0;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+body.dark-mode .scaffold-hunter .data-info {
+  background: #333;
+  color: #aaa;
+}
+
+.scaffold-hunter .row-number {
+  color: #999;
+  font-size: 0.85rem;
+  width: 40px;
+}
+
+.scaffold-hunter .section {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+body.dark-mode .scaffold-hunter .section {
+  background-color: #1a1a1a;
+  border-color: #333;
+}
+
+.scaffold-hunter .section h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.25rem;
+  text-align: center !important;
+  display: block;
+}
+
+body.dark-mode .scaffold-hunter .section h3 {
+  color: #fff;
+}
+
+/* File Input */
+.scaffold-hunter .file-input-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.scaffold-hunter .file-input {
+  display: none;
+}
+
+.scaffold-hunter .file-label {
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: #646cff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.scaffold-hunter .file-label:hover {
+  background-color: #535bf2;
+}
+
+.scaffold-hunter .file-input-container .btn {
+  padding: 1rem 3rem;
+  font-size: 1rem;
+}
+
+.scaffold-hunter .file-name {
+  color: #666;
+  font-size: 0.9rem;
+  text-align: center;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+body.dark-mode .scaffold-hunter .file-name {
+  color: #aaa;
+}
+
+/* Buttons */
+.scaffold-hunter .btn {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.scaffold-hunter .btn-primary {
+  background-color: #646cff;
+  color: white;
+  border-color: #535bf2;
+}
+
+.scaffold-hunter .btn-primary:hover:not(:disabled) {
+  background-color: #535bf2;
+  border-color: #4349d8;
+}
+
+.scaffold-hunter .btn-primary:disabled {
+  background-color: #ccc;
+  border-color: #bbb;
+  cursor: not-allowed;
+}
+
+body.dark-mode .scaffold-hunter .btn-primary:disabled {
+  background-color: #444;
+  border-color: #555;
+}
+
+.scaffold-hunter .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  border-color: #5a6268;
+}
+
+.scaffold-hunter .btn-secondary:hover {
+  background-color: #5a6268;
+  border-color: #4e555b;
+}
+
+body.dark-mode .scaffold-hunter .btn-primary {
+  border-color: #7c83ff;
+}
+
+body.dark-mode .scaffold-hunter .btn-primary:hover:not(:disabled) {
+  border-color: #9ba0ff;
+}
+
+.scaffold-hunter .btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* Options */
+.scaffold-hunter .options-row {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.scaffold-hunter .options-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #555;
+}
+
+body.dark-mode .scaffold-hunter .options-row label {
+  color: #ccc;
+}
+
+.scaffold-hunter .options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.scaffold-hunter .option-group {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .option-group {
+  background: #2a2a2a;
+  border-color: #333;
+}
+
+.scaffold-hunter .option-group label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: #444;
+}
+
+body.dark-mode .scaffold-hunter .option-group label {
+  color: #ddd;
+}
+
+.scaffold-hunter .option-help {
+  font-size: 0.85rem;
+  color: #888;
+  margin: 0.5rem 0 0 0;
+}
+
+body.dark-mode .scaffold-hunter .option-help {
+  color: #999;
+}
+
+.scaffold-hunter .select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  font-size: 0.95rem;
+  min-width: 150px;
+}
+
+body.dark-mode .scaffold-hunter .select {
+  background: #2a2a2a;
+  border-color: #444;
+  color: #fff;
+}
+
+.scaffold-hunter .number-input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  font-size: 0.95rem;
+  width: 80px;
+}
+
+body.dark-mode .scaffold-hunter .number-input {
+  background: #2a2a2a;
+  border-color: #444;
+  color: #fff;
+}
+
+/* Progress Bar */
+.scaffold-hunter .loading-container {
+  margin-top: 1.5rem;
+}
+
+.scaffold-hunter .progress-section {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .progress-section {
+  background: #2a2a2a;
+  border-color: #333;
+}
+
+.scaffold-hunter .progress-status {
+  margin: 0 0 0.5rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+body.dark-mode .scaffold-hunter .progress-status {
+  color: #ccc;
+}
+
+.scaffold-hunter .progress-bar-container {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+body.dark-mode .scaffold-hunter .progress-bar-container {
+  background: #3a3a3a;
+}
+
+.scaffold-hunter .progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #646cff, #818cf8);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.scaffold-hunter .progress-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.scaffold-hunter .progress-percent {
+  margin: 0.5rem 0 0 0;
+  text-align: right;
+  color: #646cff;
+  font-weight: 600;
+}
+
+/* Stats Grid */
+.scaffold-hunter .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.scaffold-hunter .stat-card {
+  background: #f8f9fa;
+  padding: 1.25rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .stat-card {
+  background: #2a2a2a;
+  border-color: #333;
+}
+
+.scaffold-hunter .stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #646cff;
+}
+
+body.dark-mode .scaffold-hunter .stat-value {
+  color: #818cf8;
+}
+
+.scaffold-hunter .stat-label {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+body.dark-mode .scaffold-hunter .stat-label {
+  color: #aaa;
+}
+
+/* Dataset Info */
+.scaffold-hunter .dataset-info {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.scaffold-hunter .dataset-info p {
+  margin: 0;
+  color: #555;
+}
+
+body.dark-mode .scaffold-hunter .dataset-info p {
+  color: #ccc;
+}
+
+/* Expander/Details */
+.scaffold-hunter .expander {
+  margin: 1rem 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+body.dark-mode .scaffold-hunter .expander {
+  border-color: #333;
+}
+
+.scaffold-hunter .expander summary {
+  padding: 0.75rem 1rem;
+  background: #f8f9fa;
+  cursor: pointer;
+  font-weight: 500;
+  color: #444;
+  user-select: none;
+}
+
+body.dark-mode .scaffold-hunter .expander summary {
+  background: #2a2a2a;
+  color: #ddd;
+}
+
+.scaffold-hunter .expander summary:hover {
+  background: #eee;
+}
+
+body.dark-mode .scaffold-hunter .expander summary:hover {
+  background: #333;
+}
+
+.scaffold-hunter .expander[open] summary {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .expander[open] summary {
+  border-bottom-color: #333;
+}
+
+/* Pagination */
+.scaffold-hunter .pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.scaffold-hunter .page-btn {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.15s;
+}
+
+.scaffold-hunter .page-btn:hover:not(:disabled) {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+
+.scaffold-hunter .page-btn.active {
+  background: #646cff;
+  border-color: #646cff;
+  color: #fff;
+}
+
+.scaffold-hunter .page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+body.dark-mode .scaffold-hunter .page-btn {
+  background: #333;
+  border-color: #555;
+  color: #fff;
+}
+
+body.dark-mode .scaffold-hunter .page-btn:hover:not(:disabled) {
+  background: #444;
+  border-color: #666;
+}
+
+body.dark-mode .scaffold-hunter .page-btn.active {
+  background: #646cff;
+  border-color: #646cff;
+}
+
+.scaffold-hunter .page-ellipsis {
+  padding: 0 0.25rem;
+  color: #666;
+}
+
+body.dark-mode .scaffold-hunter .page-ellipsis {
+  color: #888;
+}
+
+.scaffold-hunter .page-info {
+  margin-left: 0.75rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+body.dark-mode .scaffold-hunter .page-info {
+  color: #aaa;
+}
+
+/* Scaffold Grid */
+.scaffold-hunter .scaffold-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.scaffold-hunter .scaffold-card {
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-card {
+  background: #1a1a1a;
+  border-color: #333;
+}
+
+.scaffold-hunter .scaffold-card:hover {
+  border-color: #646cff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.15);
+}
+
+.scaffold-hunter .scaffold-card.selected {
+  border-color: #646cff;
+  background: #f0f4ff;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-card.selected {
+  background: #252535;
+}
+
+.scaffold-hunter .scaffold-id {
+  background: #646cff;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-id {
+  background: #818cf8;
+}
+
+.scaffold-hunter .scaffold-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+  background: #fafafa;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-image {
+  background: #222;
+}
+
+.scaffold-hunter .scaffold-info {
+  text-align: center;
+}
+
+.scaffold-hunter .scaffold-count {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-count {
+  color: #fff;
+}
+
+.scaffold-hunter .scaffold-activity {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-activity {
+  color: #aaa;
+}
+
+.scaffold-hunter .scaffold-smiles {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 0.5rem;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-smiles {
+  color: #777;
+}
+
+.scaffold-hunter .scaffold-smiles-full {
+  font-size: 0.7rem;
+  color: #888;
+  margin-top: 0.5rem;
+  font-family: monospace;
+  word-break: break-all;
+  line-height: 1.3;
+  max-height: 3.5em;
+  overflow-y: auto;
+  text-align: left;
+  padding: 0.25rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-smiles-full {
+  color: #999;
+  background: #2a2a2a;
+}
+
+/* Scaffold Details */
+.scaffold-hunter .scaffold-details {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.scaffold-hunter .scaffold-detail-image {
+  flex-shrink: 0;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-detail-image {
+  background: #222;
+  border-color: #333;
+}
+
+.scaffold-hunter .scaffold-detail-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.scaffold-hunter .scaffold-detail-info p {
+  margin: 0.5rem 0;
+  color: #555;
+  word-break: break-all;
+}
+
+body.dark-mode .scaffold-hunter .scaffold-detail-info p {
+  color: #ccc;
+}
+
+/* Molecule Grid */
+.scaffold-hunter .molecule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.scaffold-hunter .molecule-card {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 0.5rem;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+body.dark-mode .scaffold-hunter .molecule-card {
+  background: #222;
+  border-color: #333;
+}
+
+.scaffold-hunter .molecule-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.scaffold-hunter .molecule-index {
+  color: #888;
+  font-weight: 500;
+}
+
+.scaffold-hunter .molecule-activity {
+  color: #646cff;
+  font-weight: 500;
+}
+
+body.dark-mode .scaffold-hunter .molecule-activity {
+  color: #818cf8;
+}
+
+/* Button Row */
+.scaffold-hunter .button-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Info/Error Messages */
+.scaffold-hunter .info {
+  color: #666;
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+body.dark-mode .scaffold-hunter .info {
+  color: #aaa;
+}
+
+.scaffold-hunter .error {
+  color: #dc3545;
+  background: #fff5f5;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  text-align: center;
+  margin: 1rem 0;
+  border: 1px solid #f5c6cb;
+}
+
+body.dark-mode .scaffold-hunter .error {
+  background: #3a2a2a;
+  border-color: #5a3a3a;
+}
+
+.scaffold-hunter .loading {
+  color: #646cff;
+  text-align: center;
+}
+
+.scaffold-hunter .loading-rdkit {
+  text-align: center;
+  padding: 2rem;
+}
+/* Network Map Styles */
+.scaffold-hunter .network-map-container {
+  padding: 1rem;
+}
+
+/* Fullscreen mode */
+.scaffold-hunter .network-map-container.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+body.dark-mode .scaffold-hunter .network-map-container.fullscreen {
+  background: #1a1a1a;
+}
+
+.scaffold-hunter .network-map-container.fullscreen .network-map {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}
+
+.scaffold-hunter .network-map-container.fullscreen .network-node-structure {
+  padding: 8px;
+}
+
+.scaffold-hunter .network-map-container.fullscreen .network-scaffold .network-node-structure {
+  box-shadow: 0 6px 20px rgba(100, 108, 255, 0.4);
+}
+
+.scaffold-hunter .network-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.scaffold-hunter .network-map-container.fullscreen .network-title {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}
+
+body.dark-mode .scaffold-hunter .network-title {
+  color: #e0e0e0;
+}
+
+.scaffold-hunter .network-map {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background: #fafafa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+body.dark-mode .scaffold-hunter .network-map {
+  background: #1e1e1e;
+}
+
+.scaffold-hunter .network-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.scaffold-hunter .network-edge {
+  stroke: #ccc;
+  stroke-width: 2;
+  stroke-dasharray: 5, 3;
+}
+
+body.dark-mode .scaffold-hunter .network-edge {
+  stroke: #555;
+}
+
+.scaffold-hunter .network-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  z-index: 2;
+  transition: transform 0.2s ease;
+}
+
+.scaffold-hunter .network-node:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  z-index: 10;
+}
+
+.scaffold-hunter .network-node-structure {
+  background: white;
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  border: 2px solid transparent;
+}
+
+.scaffold-hunter .network-scaffold .network-node-structure {
+  border-color: #646cff;
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.3);
+}
+
+.scaffold-hunter .network-molecule .network-node-structure {
+  border-color: #28a745;
+}
+
+.scaffold-hunter .network-molecule:hover .network-node-structure {
+  border-color: #218838;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+}
+
+body.dark-mode .scaffold-hunter .network-node-structure {
+  background: #2a2a2a;
+}
+
+.scaffold-hunter .network-node-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.scaffold-hunter .scaffold-label {
+  background: #646cff;
+  color: white;
+}
+
+.scaffold-hunter .molecule-label {
+  background: #28a745;
+  color: white;
+}
+
+.scaffold-hunter .molecule-activity-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: #ffc107;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 3px;
+  padding: 1px 4px;
+  margin-top: 2px;
+}
+
+.scaffold-hunter .network-info {
+  text-align: center;
+  color: #888;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+body.dark-mode .scaffold-hunter .network-info {
+  color: #aaa;
+}
+
+/* Network Map Header with Reset Button */
+.scaffold-hunter .network-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.scaffold-hunter .network-header .network-title {
+  margin: 0;
+}
+
+.scaffold-hunter .network-header-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.scaffold-hunter .btn-small {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.scaffold-hunter .network-hint {
+  text-align: center;
+  color: #888;
+  font-size: 0.8rem;
+  margin: 0 0 0.5rem 0;
+  font-style: italic;
+}
+
+body.dark-mode .scaffold-hunter .network-hint {
+  color: #aaa;
+}
+
+/* Draggable molecule styles */
+.scaffold-hunter .network-molecule {
+  cursor: grab;
+}
+
+.scaffold-hunter .network-molecule:active,
+.scaffold-hunter .network-molecule.is-dragging {
+  cursor: grabbing;
+  z-index: 100 !important;
+}
+
+.scaffold-hunter .network-molecule.is-dragging {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+
+.scaffold-hunter .network-molecule.is-dragging .network-node-structure {
+  box-shadow: 0 8px 24px rgba(40, 167, 69, 0.5);
+  border-color: #1e7e34;
+}
+
+.scaffold-hunter .network-map.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.scaffold-hunter .network-map.dragging .network-molecule {
+  pointer-events: none;
+}
+
+.scaffold-hunter .network-map.dragging .network-molecule.is-dragging {
+  pointer-events: auto;
+}
+
+/* Disable transition during drag for smoother movement */
+.scaffold-hunter .network-map.dragging .network-node {
+  transition: none;
+}
+
+/* Activity Distribution Table */
+.scaffold-hunter .scaffold-activity-distribution {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+.scaffold-hunter .distribution-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.scaffold-hunter .distribution-table thead {
+  background-color: #f8f9fa;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+body.dark-mode .scaffold-hunter .distribution-table thead {
+  background-color: #2a2a2a;
+}
+
+.scaffold-hunter .distribution-table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+}
+
+body.dark-mode .scaffold-hunter .distribution-table th {
+  color: #e0e0e0;
+  border-bottom-color: #444;
+}
+
+.scaffold-hunter .distribution-table td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #eee;
+}
+
+body.dark-mode .scaffold-hunter .distribution-table td {
+  border-bottom-color: #333;
+}
+
+.scaffold-hunter .distribution-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+body.dark-mode .scaffold-hunter .distribution-table tr:hover {
+  background-color: #2a2a2a;
+}
+
+.scaffold-hunter .scaffold-cell {
+  width: 220px;
+  text-align: center;
+}
+
+.scaffold-hunter .count-cell {
+  width: 100px;
+  text-align: center;
+  font-weight: 500;
+  color: #646cff;
+  font-size: 1.1rem;
+}
+
+.scaffold-hunter .boxplot-cell {
+  width: auto;
+  min-width: 400px;
+}
+
+.scaffold-hunter .boxplot-cell .js-plotly-plot {
+  margin: 0 auto;
+}
